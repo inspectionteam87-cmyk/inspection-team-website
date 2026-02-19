@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TECH DRIVE | Forensic Car Inspection</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .hero-gradient { background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&q=80'); background-size: cover; background-position: center; }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans">
+
+    <nav class="bg-slate-900 text-white p-4 sticky top-0 z-50">
+        <div class="container mx-auto flex justify-between items-center">
+            <h1 class="text-2xl font-bold tracking-tighter">TECH <span class="text-blue-500">DRIVE</span></h1>
+            <div class="space-x-6 hidden md:block">
+                <a href="#services" class="hover:text-blue-400">Services</a>
+                <a href="#book" class="bg-blue-600 px-4 py-2 rounded-lg font-bold">Book Now</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero-gradient h-[60vh] flex flex-col justify-center items-center text-center text-white px-4">
+        <h2 class="text-4xl md:text-6xl font-extrabold mb-4">Don't Buy A Car Blindfolded</h2>
+        <p class="text-lg md:text-xl mb-8 max-w-2xl text-gray-300">India’s most trusted 200-point Forensic Audit starting at just ?1,399. We find what sellers hide.</p>
+        <a href="#book" class="bg-blue-600 hover:bg-blue-700 text-white px-8 py-4 rounded-full text-xl font-bold transition">Start Inspection</a>
+    </header>
+
+    <section id="services" class="py-20 container mx-auto px-4">
+        <h3 class="text-3xl font-bold text-center mb-12 uppercase tracking-widest">Our Packages</h3>
+        <div class="grid md:grid-cols-3 gap-8">
+            
+            <div class="bg-white border rounded-xl p-8 text-center hover:shadow-xl transition">
+                <h4 class="text-xl font-bold text-gray-500">LITE PDI</h4>
+                <div class="text-4xl font-bold my-4">?899</div>
+                <p class="text-sm text-gray-500 mb-6 font-semibold">BEST FOR NEW CARS</p>
+                <ul class="text-left space-y-3 mb-8 text-gray-600">
+                    <li>? 50-Point Visual Audit</li>
+                    <li>? Panel Gap Alignment</li>
+                    <li>? Interior/Exterior Scuffs</li>
+                    <li>? Digital Report</li>
+                </ul>
+                <a href="#book" class="block w-full border border-blue-600 text-blue-600 py-2 rounded font-bold">Choose Lite</a>
+            </div>
+
+            <div class="bg-slate-900 border rounded-xl p-8 text-center text-white transform scale-105 shadow-2xl relative">
+                <span class="absolute top-0 right-0 bg-blue-500 text-xs px-3 py-1 rounded-bl-lg font-bold">MOST POPULAR</span>
+                <h4 class="text-xl font-bold">FORENSIC 200</h4>
+                <div class="text-4xl font-bold my-4">?1,399</div>
+                <p class="text-sm text-blue-400 mb-6 font-semibold">USED CAR STANDARD</p>
+                <ul class="text-left space-y-3 mb-8 text-gray-300">
+                    <li>? 200 Forensic Points</li>
+                    <li>? Digital Paint Gauge Scan</li>
+                    <li>? OBD-II Brain Scan</li>
+                    <li>? Detailed Fault Gallery</li>
+                </ul>
+                <a href="#book" class="block w-full bg-blue-600 py-2 rounded font-bold">Book Forensic</a>
+            </div>
+
+            <div class="bg-white border rounded-xl p-8 text-center hover:shadow-xl transition">
+                <h4 class="text-xl font-bold text-yellow-600">LUXURY ELITE</h4>
+                <div class="text-4xl font-bold my-4">?4,499</div>
+                <p class="text-sm text-gray-500 mb-6 font-semibold">BMW, AUDI, MERCEDES</p>
+                <ul class="text-left space-y-3 mb-8 text-gray-600">
+                    <li>? 300+ Point Expert Scan</li>
+                    <li>? Full ECU System Diag</li>
+                    <li>? Air Suspension Check</li>
+                    <li>? Premium History Verification</li>
+                </ul>
+                <a href="#book" class="block w-full border border-blue-600 text-blue-600 py-2 rounded font-bold">Book Luxury</a>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="book" class="bg-gray-200 py-20 px-4">
+        <div class="max-w-xl mx-auto bg-white p-8 rounded-2xl shadow-lg">
+            <h3 class="text-2xl font-bold mb-6 text-center">Book Your Inspection</h3>
+            <form action="mailto:inspectionteam87@gmail.com" method="post" enctype="text/plain" class="space-y-4">
+                <input type="text" name="car_model" placeholder="Car Model (e.g. Swift VXi)" class="w-full p-3 border rounded-lg" required>
+                <input type="text" name="location" placeholder="Inspection Address" class="w-full p-3 border rounded-lg" required>
+                <input type="tel" name="seller_phone" placeholder="Seller Phone Number" class="w-full p-3 border rounded-lg" required>
+                <select name="package" class="w-full p-3 border rounded-lg">
+                    <option value="Forensic 1399">Forensic 200 - ?1,399</option>
+                    <option value="Luxury 4499">Luxury Elite - ?4,499</option>
+                    <option value="Lite 899">Lite PDI - ?899</option>
+                </select>
+                <button type="submit" class="w-full bg-slate-900 text-white py-4 rounded-lg font-bold text-lg hover:bg-slate-800">Confirm Booking</button>
+            </form>
+            <p class="text-xs text-center mt-4 text-gray-500">Payment will be collected via UPI after form submission.</p>
+        </div>
+    </section>
+
+    <footer class="bg-slate-900 text-gray-400 py-10 text-center">
+        <p class="mb-2">TECH DRIVE | 200 Points. 1 Truth.</p>
+        <p class="text-sm">Contact: inspectionteam87@gmail.com</p>
+    </footer>
+
+</body>
+</html>
